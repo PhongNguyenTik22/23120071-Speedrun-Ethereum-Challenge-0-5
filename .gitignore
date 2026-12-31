@@ -1,0 +1,27 @@
+# Dependencies & Yarn cache
+**/node_modules/
+**/.yarn/cache/
+**/.yarn/unplugged/
+**/.pnp.*
+
+# Build & Hardhat artifacts
+**/.next/
+**/out/
+**/dist/
+**/artifacts/
+**/cache/
+**/typechain-types/
+**/generated/
+
+# Secrets & Deployment configs
+**/.env
+**/.env.local
+**/.env.*.local
+**/.vercel/
+
+# Scaffold auto generate files
+**/.agents/
+**/.ai/
+**/.claude/
+**/.cursor/
+**/.opencode/
